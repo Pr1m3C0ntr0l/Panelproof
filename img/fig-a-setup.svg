@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <title id="t">Figure A — Test arrangement</title>
+  <desc id="d">Side view. One unshaded panel tilted toward the sun. The irradiance sensor sits beside the panel on the same tilt, parallel to the panel face. Two leads run from that single panel to a PV tester on the ground.</desc>
+  <rect width="480" height="340" fill="#f4efe6"/>
+  <!-- sun + rays -->
+  <circle cx="60" cy="56" r="22" fill="none" stroke="#d9891a" stroke-width="4"/>
+  <g stroke="#d9891a" stroke-width="3" stroke-linecap="round">
+    <line x1="96" y1="76" x2="196" y2="132"/><line x1="86" y1="96" x2="186" y2="152"/><line x1="106" y1="58" x2="206" y2="114"/>
+  </g>
+  <g fill="#d9891a"><path d="M196 132l-12-1 6-9z"/><path d="M186 152l-12-1 6-9z"/><path d="M206 114l-12-1 6-9z"/></g>
+  <!-- ground -->
+  <line x1="20" y1="290" x2="460" y2="290" stroke="#1b1d20" stroke-width="3"/>
+  <!-- stand -->
+  <g stroke="#1b1d20" stroke-width="4" stroke-linecap="round"><line x1="330" y1="150" x2="330" y2="290"/><line x1="232" y1="236" x2="232" y2="290"/></g>
+  <!-- panel (side profile) -->
+  <g transform="rotate(-30 280 200)">
+    <rect x="170" y="192" width="230" height="14" rx="2" fill="#1b1d20"/>
+    <rect x="172" y="186" width="226" height="6" fill="#4a6a8a"/>
+    <!-- junction box on rear -->
+    <rect x="300" y="206" width="30" height="12" fill="#1b1d20"/>
+    <!-- sensor on same plane -->
+    <rect x="405" y="186" width="34" height="14" rx="2" fill="#d9891a" stroke="#1b1d20" stroke-width="2"/>
+    <line x1="405" y1="182" x2="439" y2="182" stroke="#1f9d55" stroke-width="2" stroke-dasharray="4 3"/>
+    <line x1="170" y1="182" x2="398" y2="182" stroke="#1f9d55" stroke-width="2" stroke-dasharray="4 3"/>
+  </g>
+  <!-- leads to tester -->
+  <path d="M302 222 C 300 260, 250 270, 160 268" fill="none" stroke="#c8372d" stroke-width="3"/>
+  <path d="M312 216 C 316 262, 260 278, 160 278" fill="none" stroke="#1b1d20" stroke-width="3"/>
+  <!-- tester -->
+  <rect x="78" y="246" width="84" height="44" rx="6" fill="#1b1d20"/>
+  <rect x="88" y="254" width="48" height="18" rx="2" fill="#d6e4c8"/>
+  <text x="112" y="268" font-size="12" font-weight="700" text-anchor="middle" fill="#1b1d20">W</text>
+  <!-- labels -->
+  <g font-size="15" fill="#1b1d20">
+    <text x="300" y="44" font-weight="700">1 · One panel only</text>
+    <text x="300" y="64">clean, no shade at all</text>
+    <text x="470" y="188" text-anchor="end" font-weight="700">2 · Sensor</text>
+    <text x="470" y="206" text-anchor="end">same tilt as panel</text>
+    <line x1="440" y1="172" x2="424" y2="146" stroke="#1b1d20" stroke-width="1.5"/>
+    <text x="20" y="190" font-weight="700">3 · PV tester</text>
+    <text x="20" y="208" font-size="13">this panel only,</text>
+    <text x="20" y="224" font-size="13">within its limits</text>
+  </g>
+  <text x="240" y="322" font-size="13" text-anchor="middle" fill="#1b1d20">Dashed green line: sensor face parallel to panel face</text>
+</svg>

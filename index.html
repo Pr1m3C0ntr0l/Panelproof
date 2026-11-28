@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-AU" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1012">
+  <meta name="description" content="PanelProof — used solar panel field check. Field estimate only, not a safety certificate.">
+  <title>PanelProof</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="appbar">
+    <div class="appbar-in">
+      <a class="brand" href="#/" aria-label="PanelProof home"><span class="brand-mark" aria-hidden="true"></span>PANELPROOF</a>
+      <span class="spacer"></span>
+      <span id="save-pill" class="pill" role="status" aria-live="polite" hidden></span>
+      <span id="net-pill" class="pill" role="status"></span>
+      <button id="theme-btn" class="iconbtn" data-act="theme" type="button">Sun</button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"><p>Loading…</p></main>
+  <div id="print-root" aria-hidden="true"></div>
+  <noscript><p style="padding:16px">PanelProof needs JavaScript enabled.</p></noscript>
+  <script src="vendor/qrcode.js"></script>
+  <script src="vendor/jspdf.umd.min.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

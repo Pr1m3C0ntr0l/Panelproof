@@ -1,0 +1,13 @@
+{
+  "name": "panelproof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PanelProof — used solar panel field check (static PWA, no build step)",
+  "scripts": {
+    "start": "python3 -m http.server 8765",
+    "test": "node tests/calc.test.mjs",
+    "e2e": "python3 tests/e2e.py"
+  },
+  "license": "UNLICENSED"
+}

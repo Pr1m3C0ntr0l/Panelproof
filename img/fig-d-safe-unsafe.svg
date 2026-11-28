@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <title id="t">Figure D — Safe and unsafe tester connection</title>
+  <desc id="d">Left, marked correct: one panel connected to the PV tester. Right, marked wrong: three panels wired in series to the tester; their voltages add up and can exceed the tester limit. The Altronics Q0967 published limits are 12 to 60 volts, 0 to 35 amps and 5 to 800 watts. Never exceed them and follow the tester manual.</desc>
+  <rect width="480" height="360" fill="#f4efe6"/>
+  <line x1="240" y1="14" x2="240" y2="270" stroke="#1b1d20" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <!-- left: correct -->
+  <circle cx="34" cy="34" r="16" fill="#1f9d55"/><path d="M26 34l6 6 11-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="58" y="40" font-size="16" font-weight="700" fill="#1f9d55">ONE PANEL</text>
+  <rect x="76" y="62" width="88" height="124" fill="#2c4864" stroke="#9aa3ab" stroke-width="4"/>
+  <path d="M104 186 C 104 210, 96 220, 96 232" stroke="#c8372d" stroke-width="3" fill="none"/>
+  <path d="M136 186 C 136 210, 144 220, 144 232" stroke="#1b1d20" stroke-width="3" fill="none"/>
+  <rect x="80" y="232" width="80" height="34" rx="6" fill="#1b1d20"/>
+  <text x="120" y="254" font-size="12" font-weight="700" text-anchor="middle" fill="#f4efe6">TESTER</text>
+  <!-- right: wrong -->
+  <circle cx="274" cy="34" r="16" fill="#c8372d"/><path d="M267 27l14 14M281 27l-14 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <text x="298" y="40" font-size="16" font-weight="700" fill="#c8372d">SERIES STRING</text>
+  <g fill="#2c4864" stroke="#9aa3ab" stroke-width="3">
+    <rect x="262" y="62" width="58" height="96"/><rect x="330" y="62" width="58" height="96"/><rect x="398" y="62" width="58" height="96"/>
+  </g>
+  <g stroke="#1b1d20" stroke-width="3" fill="none"><path d="M308 158 C 316 172, 334 172, 342 158"/><path d="M376 158 C 384 172, 402 172, 410 158"/></g>
+  <path d="M274 158 C 274 200, 330 214, 340 232" stroke="#c8372d" stroke-width="3" fill="none"/>
+  <path d="M444 158 C 444 200, 390 214, 380 232" stroke="#1b1d20" stroke-width="3" fill="none"/>
+  <rect x="320" y="232" width="80" height="34" rx="6" fill="#1b1d20"/>
+  <text x="360" y="254" font-size="12" font-weight="700" text-anchor="middle" fill="#f4efe6">TESTER</text>
+  <text x="360" y="196" font-size="13" text-anchor="middle" fill="#c8372d" font-weight="700">Voltages add up</text>
+  <!-- footer -->
+  <rect x="14" y="282" width="452" height="66" rx="6" fill="#1b1d20"/>
+  <text x="240" y="304" font-size="13.5" font-weight="700" text-anchor="middle" fill="#f2a62b">Q0967 published limits: 12–60 V · 0–35 A · 5–800 W</text>
+  <text x="240" y="324" font-size="13" text-anchor="middle" fill="#f4efe6">Never connect a panel above any limit.</text>
+  <text x="240" y="341" font-size="13" text-anchor="middle" fill="#f4efe6">Follow the tester manual. Other testers have other limits.</text>
+</svg>

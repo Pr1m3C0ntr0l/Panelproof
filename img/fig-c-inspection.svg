@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 430" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Roboto,sans-serif">
+  <title id="t">Figure C — Visual inspection points</title>
+  <desc id="d">Front and rear of a panel with typical reject damage labelled: cracked front glass, delamination bubbles, a browned or burnt cell, a bent frame corner, a cracked or burnt backsheet, a burnt or open junction box, cut cable insulation, and a melted connector.</desc>
+  <rect width="480" height="430" fill="#f4efe6"/>
+  <text x="120" y="24" font-size="15" font-weight="700" text-anchor="middle" fill="#1b1d20">FRONT</text>
+  <text x="360" y="24" font-size="15" font-weight="700" text-anchor="middle" fill="#1b1d20">REAR</text>
+  <!-- front panel -->
+  <rect x="30" y="36" width="180" height="270" fill="#2c4864" stroke="#9aa3ab" stroke-width="6"/>
+  <g stroke="#9fb6cc" stroke-width="1" opacity="0.7">
+    <line x1="66" y1="39" x2="66" y2="303"/><line x1="102" y1="39" x2="102" y2="303"/><line x1="138" y1="39" x2="138" y2="303"/><line x1="174" y1="39" x2="174" y2="303"/>
+    <line x1="33" y1="66" x2="207" y2="66"/><line x1="33" y1="96" x2="207" y2="96"/><line x1="33" y1="126" x2="207" y2="126"/><line x1="33" y1="156" x2="207" y2="156"/><line x1="33" y1="186" x2="207" y2="186"/><line x1="33" y1="216" x2="207" y2="216"/><line x1="33" y1="246" x2="207" y2="246"/><line x1="33" y1="276" x2="207" y2="276"/>
+  </g>
+  <!-- glass crack -->
+  <path d="M60 70 l18 14 l-6 10 l20 12 M78 84 l14 -6 M72 94 l-10 14" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <!-- delamination bubbles -->
+  <g fill="#d9e3ec" opacity="0.9"><ellipse cx="160" cy="140" rx="9" ry="6"/><ellipse cx="176" cy="150" rx="6" ry="4"/><ellipse cx="166" cy="158" rx="5" ry="3"/></g>
+  <!-- burnt cell -->
+  <rect x="103" y="187" width="34" height="28" fill="#6b3b14"/>
+  <circle cx="120" cy="201" r="6" fill="#2a1406"/>
+  <!-- bent corner -->
+  <path d="M30 306 l-12 12 M30 290 l-12 28" stroke="#c8372d" stroke-width="5" fill="none"/>
+  <!-- rear panel -->
+  <rect x="270" y="36" width="180" height="270" fill="#ffffff" stroke="#9aa3ab" stroke-width="6"/>
+  <rect x="333" y="56" width="54" height="30" rx="3" fill="#1b1d20"/>
+  <path d="M340 60 q8 10 16 0 q8 10 16 0" stroke="#d9891a" stroke-width="2.5" fill="none"/>
+  <!-- cables -->
+  <path d="M345 86 C 335 150, 300 170, 300 230" fill="none" stroke="#1b1d20" stroke-width="5"/>
+  <path d="M375 86 C 385 150, 420 170, 420 230" fill="none" stroke="#1b1d20" stroke-width="5"/>
+  <rect x="320" y="146" width="12" height="7" fill="#f4efe6" transform="rotate(35 326 150)"/>
+  <rect x="290" y="230" width="20" height="34" rx="3" fill="#1b1d20"/>
+  <rect x="410" y="230" width="20" height="34" rx="3" fill="#1b1d20"/>
+  <path d="M290 262 q10 14 20 0" fill="#6b3b14"/>
+  <!-- backsheet crack -->
+  <path d="M400 110 l10 18 l-6 12 l14 22" stroke="#c8372d" stroke-width="2.5" fill="none"/>
+  <!-- callouts -->
+  <g font-size="13" fill="#1b1d20">
+    <g fill="#c8372d"><circle cx="70" cy="58" r="10"/><circle cx="190" cy="128" r="10"/><circle cx="148" cy="200" r="10"/><circle cx="14" cy="300" r="10"/>
+      <circle cx="398" cy="50" r="10"/><circle cx="430" cy="110" r="10"/><circle cx="300" cy="140" r="10"/><circle cx="280" cy="282" r="10"/></g>
+    <g fill="#ffffff" font-weight="700" text-anchor="middle" font-size="12"><text x="70" y="62">1</text><text x="190" y="132">2</text><text x="148" y="204">3</text><text x="14" y="304">4</text>
+      <text x="398" y="54">5</text><text x="430" y="114">6</text><text x="300" y="144">7</text><text x="280" y="286">8</text></g>
+  </g>
+  <g font-size="14" fill="#1b1d20">
+    <text x="24" y="338" font-weight="700" fill="#c8372d">Typical REJECT damage</text>
+    <text x="24" y="360">1 Cracked or chipped glass</text>
+    <text x="24" y="380">2 Bubbles / delamination</text>
+    <text x="24" y="400">3 Brown or burnt cell</text>
+    <text x="24" y="420">4 Bent or separated frame</text>
+    <text x="250" y="360">5 Burnt, open or loose J-box</text>
+    <text x="250" y="380">6 Cracked or torn backsheet</text>
+    <text x="250" y="400">7 Cut cable insulation</text>
+    <text x="250" y="420">8 Melted or corroded connector</text>
+  </g>
+</svg>
